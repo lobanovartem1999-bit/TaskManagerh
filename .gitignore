@@ -1,0 +1,17 @@
+# Сборка Maven
+target/
+
+# Локально скачанный Maven Wrapper
+.mvn/apache-maven-*/
+.mvn/*.tar.gz
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Логи
+*.log
